@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" href="image/icon.jpeg">
+  <title>Enhanced form</title>
+</head>
+<body>
+  <header>
+    <h1>User Registration Portal</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>Instructions</h2>
+      <ul>
+        <li>Fill in all required fields marked with *</li>
+        <li>Use a valid email address</li>
+        <li>Passwords must be at least 8 characters</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Benefits of Registration</h2>
+      <table border="2px">
+        <thead>
+          <tr align="center" style="font-size: 20px;" >
+            <th>Feature</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr align="center" style="font-size: 20px;">
+            <td>Newsletter</td>
+            <td>Stay updated with the latest news and updates</td>
+          </tr>
+          <tr>
+            <td>Exclusive Content</td>
+            <td>Access members-only articles and videos</td>
+          </tr>
+          <tr>
+            <td>Support</td>
+            <td>Get priority customer service</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Registration Form</h2>
+      <form action="#" method="POST" autocomplete="on">
+        <fieldset>
+          <legend>Personal Information</legend>
+
+          <label for="fullname">Full Name *</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Jacob Juma" required minlength="6" maxlength="10"/>
+
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" placeholder="example@email.com" required />
+
+          <label for="dob">Date of Birth *</label>
+          <input type="date" id="dob" name="dob" required />
+
+          <label for="gender">Gender</label>
+          <select id="gender" name="gender">
+            <option value="">--Select--</option>
+            <option>Female</option>
+            <option>Male</option>
+            <option>Other</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>Account Details</legend>
+
+          <label for="username" >Username *</label>
+          <input type="text" id="username" name="username" placeholder="Your unique username" required minlength="6" maxlength="10" />
+
+          <label for="password">Password *</label>
+          <input type="password" id="password" name="password" minlength="8" required minlength="6" maxlength="10" />
+
+          <label for="confirm">Confirm Password *</label>
+          <input type="password" id="confirm" name="confirm" minlength="8" required minlength="6" maxlength="10"/>
+
+          <label for="refcode">Referral Code</label>
+          <input type="text" id="refcode" name="refcode" value="WELCOME2025" readonly />
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferences</legend>
+
+          <label>
+            <input type="checkbox" name="subscribe" checked />
+            Subscribe to newsletter
+          </label>
+
+          <label>
+            <input type="radio" name="contact" value="email" required />
+            Contact me via Email
+          </label>
+          <label>
+            <input type="radio" name="contact" value="phone" />
+            Contact me via Phone
+          </label>
+
+          <label for="bio">Short Bio</label>
+          <textarea id="bio" name="bio" rows="4" placeholder="Tell us something about yourself..." minlength="20" maxlength="50"></textarea>
+        </fieldset>
+
+        <button type="submit">Register</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Introduction Video</h2>
+      <video controls>
+        <source src="video/mov_bbb.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <section>
+      <h2> Image</h2>
+      <img src="image/place holder.jpg" alt="Sample placeholder image" width="600px"/>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Enhanced Form . kabaiku mbuthia.</p>
+  </footer>
+</body>
+</html>
